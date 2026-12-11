@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mudras: The Sacred Language of the Hands — Illustrated Guide</title>
+  <meta name="description" content="An illustrated guide to the eight main mudras: what they mean, how they look and how to form them, and what elements, chakras, and traditions they are associated with.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Mudras Illustrated Guide — Home">
+        <span class="brand-mark" aria-hidden="true">❖</span>
+        <span class="brand-text">
+          <span class="brand-name">Mudras</span>
+          <span class="brand-sub">Illustrated Compendium</span>
+        </span>
+      </a>
+      <nav aria-label="Primary" class="primary-nav">
+        <ul>
+          <li><a href="#elements">Five Elements</a></li>
+          <li><a href="#gallery">Main Mudras</a></li>
+          <li><a href="#comparison">Quick Reference</a></li>
+          <li><a href="#practice">How to Practice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Yoga · Hinduism · Buddhism · Ayurveda</p>
+          <h1>Mudras: The Sacred Language of the Hands</h1>
+          <p class="hero-lead">
+            In Sanskrit, <span lang="sa" class="sanskrit-inline">mudrā</span> (<span lang="sa">मुद्रा</span>) means
+            <em>“seal,” “mark,”</em> or <em>“gesture.”</em> For millennia, these symbolic hand postures have been used
+            in meditation, iconography, and yogic practice to focus the mind, balance elemental energies, and express
+            profound states of consciousness.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn btn-primary">Explore the 8 Main Mudras</a>
+            <a href="#elements" class="btn btn-secondary">The Five Elements Map</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>8</dt>
+              <dd>Foundational Mudras</dd>
+            </div>
+            <div>
+              <dt>5</dt>
+              <dd>Elements (<span lang="sa">Mahābhūta</span>)</dd>
+            </div>
+            <div>
+              <dt>3,000+</dt>
+              <dd>Years of Iconography</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="hero-frame" id="hero-artwork">
+            <!-- Populated with featured mudra artwork -->
+          </div>
+          <figcaption class="hero-caption">
+            <strong>Gyan Mudra</strong> (<span lang="sa">ज्ञान मुद्रा</span>) — Index finger &amp; thumb united in the classic seal of wisdom.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Five Elements Section -->
+    <section id="elements" class="section elements-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Why Hand Gestures Work</p>
+          <h2>The Five Fingers &amp; The Five Elements</h2>
+          <p class="section-intro">
+            In Ayurveda and yogic philosophy, the human body is composed of five elemental forces
+            (<span lang="sa">Pancha Mahābhūta</span>), each mapped to a specific finger. Touching the thumb
+            to other fingers creates a subtle energetic circuit. Select any finger or element below to discover
+            its qualities and highlight the mudras associated with it.
+          </p>
+        </div>
+
+        <div class="elements-layout">
+          <div class="elements-diagram-card">
+            <div id="elements-hand-container" class="elements-hand-container"></div>
+            <p class="diagram-hint">Click or tap any finger on the hand to explore its element</p>
+          </div>
+
+          <div class="elements-panel">
+            <div class="element-pills" role="group" aria-label="Select an element">
+              <!-- Populated by JS -->
+            </div>
+
+            <article class="element-detail-card" id="element-detail-card" aria-live="polite">
+              <!-- Populated by JS -->
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Illustrated Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Illustrated Compendium</p>
+          <h2>The Eight Main Mudras</h2>
+          <p class="section-intro">
+            Explore what each foundational mudra looks like, what it means, and which elements, chakras,
+            and spiritual traditions it is associated with. Select any card for step-by-step posture cues.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-group" role="group" aria-label="Filter mudras by purpose">
+            <span class="filter-label">Purpose:</span>
+            <button type="button" class="filter-chip is-active" data-filter-category="all" aria-pressed="true">All (8)</button>
+            <button type="button" class="filter-chip" data-filter-category="meditation" aria-pressed="false">Meditation &amp; Focus</button>
+            <button type="button" class="filter-chip" data-filter-category="protection" aria-pressed="false">Protection &amp; Peace</button>
+            <button type="button" class="filter-chip" data-filter-category="vitality" aria-pressed="false">Vitality &amp; Healing</button>
+            <button type="button" class="filter-chip" data-filter-category="devotion" aria-pressed="false">Heart &amp; Devotion</button>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter mudras by element">
+            <span class="filter-label">Element:</span>
+            <button type="button" class="filter-chip is-active" data-filter-element="all" aria-pressed="true">Any Element</button>
+            <button type="button" class="filter-chip" data-filter-element="fire" aria-pressed="false">Fire</button>
+            <button type="button" class="filter-chip" data-filter-element="air" aria-pressed="false">Air</button>
+            <button type="button" class="filter-chip" data-filter-element="space" aria-pressed="false">Space</button>
+            <button type="button" class="filter-chip" data-filter-element="earth" aria-pressed="false">Earth</button>
+            <button type="button" class="filter-chip" data-filter-element="water" aria-pressed="false">Water</button>
+          </div>
+        </div>
+
+        <p id="gallery-status" class="gallery-status" aria-live="polite">Showing all 8 main mudras.</p>
+
+        <div id="mudra-grid" class="mudra-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Reference Comparison Table -->
+    <section id="comparison" class="section comparison-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">At a Glance</p>
+          <h2>Meaning, Form &amp; Associations</h2>
+          <p class="section-intro">
+            A side-by-side reference comparing the eight primary mudras across their core meaning,
+            hand shape, elemental correspondence, chakra, and spiritual lineage.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="reference-table">
+            <caption>Comparison of the eight main mudras: meaning, visual form, element, chakra, and tradition</caption>
+            <thead>
+              <tr>
+                <th scope="col">Mudra</th>
+                <th scope="col">Core Meaning</th>
+                <th scope="col">How It Looks</th>
+                <th scope="col">Element(s)</th>
+                <th scope="col">Chakra</th>
+                <th scope="col">Associated Traditions</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-tbody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practice Guide -->
+    <section id="practice" class="section practice-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Mindful Practice</p>
+          <h2>How to Practice Mudras</h2>
+          <p class="section-intro">
+            Mudras require no special equipment and can be practiced seated in meditation, during yoga,
+            or in quiet moments throughout the day.
+          </p>
+        </div>
+
+        <ol class="practice-steps">
+          <li class="practice-card">
+            <span class="practice-num" aria-hidden="true">01</span>
+            <h3>Light, Effortless Touch</h3>
+            <p>
+              Fingertips should meet with gentle, relaxed contact—never pressed tightly or forced.
+              Tension in the fingers blocks ease of breath and concentration.
+            </p>
+          </li>
+          <li class="practice-card">
+            <span class="practice-num" aria-hidden="true">02</span>
+            <h3>Steady Posture &amp; Breath</h3>
+            <p>
+              Sit with a tall, comfortable spine and relaxed shoulders. Pair the mudra with slow,
+              unhurried diaphragmatic breathing so attention settles naturally.
+            </p>
+          </li>
+          <li class="practice-card">
+            <span class="practice-num" aria-hidden="true">03</span>
+            <h3>Duration &amp; Consistency</h3>
+            <p>
+              Begin with 5 to 10 minutes daily, or hold a gesture for a few intentional breaths
+              before meditation. Traditional Ayurvedic practice often builds up to 15–30 minutes.
+            </p>
+          </li>
+          <li class="practice-card">
+            <span class="practice-num" aria-hidden="true">04</span>
+            <h3>Clear Intention</h3>
+            <p>
+              Choose one mudra that matches your present need—such as Gyan for focus, Abhaya for calm
+              courage, or Padma to open the heart—rather than switching rapidly between many.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span aria-hidden="true">❖</span> <strong>Mudras: The Sacred Language of the Hands</strong>
+      </p>
+      <p class="footer-note">
+        An illustrated educational guide to traditional yogic, Hindu, and Buddhist hand gestures.
+        Photographs sourced from Wikimedia Commons under Creative Commons licenses.
+        For cultural and mindfulness exploration; not a substitute for medical advice.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Native Accessible Detail Modal Dialog with Light-Dismiss -->
+  <dialog id="mudra-dialog" class="mudra-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div class="dialog-title-group">
+          <p class="dialog-eyebrow" id="dialog-category"></p>
+          <h2 id="dialog-title"></h2>
+          <p class="dialog-sanskrit" id="dialog-sanskrit"></p>
+        </div>
+        <button type="button" class="dialog-close" id="dialog-close-btn" aria-label="Close mudra details">
+          <span aria-hidden="true">✕</span>
+        </button>
+      </header>
+
+      <div class="dialog-body">
+        <div class="dialog-art-column">
+          <div class="dialog-art-frame" id="dialog-art"></div>
+          <p class="dialog-translation" id="dialog-translation"></p>
+
+          <dl class="dialog-associations" id="dialog-associations">
+            <!-- Populated by JS -->
+          </dl>
+        </div>
+
+        <div class="dialog-info-column">
+          <section class="dialog-section">
+            <h3>What It Means &amp; Symbolizes</h3>
+            <p id="dialog-meaning"></p>
+          </section>
+
+          <section class="dialog-section">
+            <h3>How It Looks &amp; How to Form It</h3>
+            <ol id="dialog-steps" class="dialog-steps"></ol>
+          </section>
+
+          <section class="dialog-section">
+            <h3>Key Benefits</h3>
+            <ul id="dialog-benefits" class="dialog-benefits"></ul>
+          </section>
+
+          <aside class="dialog-practice-tip">
+            <strong>Recommended Practice:</strong>
+            <span id="dialog-practice"></span>
+          </aside>
+        </div>
+      </div>
+
+      <footer class="dialog-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="dialog-prev-btn">← Previous Mudra</button>
+        <span class="dialog-counter" id="dialog-counter"></span>
+        <button type="button" class="btn btn-secondary btn-sm" id="dialog-next-btn">Next Mudra →</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
